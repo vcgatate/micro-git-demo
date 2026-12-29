@@ -1,5 +1,5 @@
 #!/bin/bash
 echo "Hello from Jenkins CI/CD Pipeline"
-echo "Build started... On Dec29"
+echo "Build started... On Dec29 Merry Christmas"
 sleep 2
 echo "Build completed successfully!"
